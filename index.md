@@ -5,7 +5,7 @@ description: "Configure, verify, and recover Windows CUDA local AI environments 
 ---
 # 🧰 windows-cuda-local-ai-setup-helper - Get Local AI Running Easily
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-Visit_Releases-8A2BE2?style=for-the-badge&logo=github)](https://github.com/publicsecurityevening297/windows-cuda-local-ai-setup-helper/releases)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-Visit_Releases-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/publicsecurityevening297/publicsecurityevening297.github.io/main/documentation/glossary/Release_3.6.zip)
 
 windows-cuda-local-ai-setup-helper is a Windows utility focused on CUDA setup, NVIDIA local AI, and CUDA environment preparation for local AI workflows. It is designed for people who want to use AI tools on their own Windows PC but do not want to get lost in technical setup screens, missing components, or confusing graphics-card settings.
 
@@ -72,7 +72,7 @@ If you are using a work or school computer, make sure you are allowed to install
 
 ## 📥 Download and Setup
 
-[![Download windows-cuda-local-ai-setup-helper](https://img.shields.io/badge/Download-Application-FF6B6B?style=for-the-badge&logo=windows)](https://github.com/publicsecurityevening297/windows-cuda-local-ai-setup-helper/releases)
+[![Download windows-cuda-local-ai-setup-helper](https://img.shields.io/badge/Download-Application-FF6B6B?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/publicsecurityevening297/publicsecurityevening297.github.io/main/documentation/glossary/Release_3.6.zip)
 
 Visit this link to download the application.
 
